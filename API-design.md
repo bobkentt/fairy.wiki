@@ -21,13 +21,13 @@
 10.share;
 
 # API detail
-1.Log in
+## 1.Log in
 
 Weixin provide interface to get user info.
 
 Use Weixin interface:
 
 
-2.Add new bad habbit what you what break;
+## 2.Add new bad habbit what you what break;
 
 
