@@ -1,7 +1,7 @@
 
 # API list
 * Log in
-* Add habbit
+* Add habit
 * Coach link
 * Coach report
 * Top-up margin
@@ -42,18 +42,18 @@ Weixin provide interface to get user info.
 ```
 
 
-## Add habbit 
-Add new bad habbit what you what break;
+## Add habit 
+Add new bad habit what you what break;
 
-URL：https://hostname:port/api/v1/habbit
+URL：https://hostname:port/api/v1/habit
 Request methold： POST
 
 Request parameter：
 
 name | type | default | state
 ---|---|---|---
-habbit_name | string | N | habbit name
-habbit_type | int | N | default habbit select 
+habit_name | string | N | habit name
+habit_type | int | N | default habit select 
 
 Result：
 
@@ -137,7 +137,7 @@ Request parameter：
 
 name | type | default | state
 ---|---|---|---
-habbit_name | string | N | max 64 char length
+habit_name | string | N | max 64 char length
 offset | int | 0 | for multipage
 limit | int | 20 | for multipage
 
@@ -169,7 +169,7 @@ Request methold： GET
 Request parameter： 
 name | type | default | state
 ---|---|---|---
-habbit_id | string | N | max 64 char length
+habit_id | string | N | max 64 char length
 ```
 {
     "errno":10000,
