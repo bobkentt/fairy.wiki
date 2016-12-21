@@ -35,7 +35,7 @@ code | state
 
 Weixin provide interface to get user info.
 
-Use Weixin interface:
+
 
 ```
 
@@ -67,6 +67,25 @@ Result：
 
 ## Link a friend to be coach
 Weixin maybe provide interface.
+
+URL：https://hostname:port/api/v1/coach/link
+Request methold： POST
+Request parameter： 
+
+name | type | default | state
+---|---|---|---
+
+Result：
+
+
+```
+{
+    "errno":10000,
+    "errmsg":"success",
+    "data":{}
+}
+```
+
 
 
 
