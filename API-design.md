@@ -118,6 +118,7 @@ URL：https://hostname:port/api/v1/history/list
 Request methold： GET
 
 Request parameter： 
+
 name | type | default | state
 ---|---|---|---
 habbit_name | string | N | max 64 char length
