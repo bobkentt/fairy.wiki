@@ -1,16 +1,16 @@
 
 # API list
 * Log in
-* Add new bad habbit what you what break
-* Link a friend to be coach
-* Coach report interface
+* Add habbit
+* Coach link
+* Coach report
 * Top-up margin
-* Application for refund
+* Refund margin
 * History list
 * History item
-* Cheer for yourself
-* share
-* upload
+* Cheer
+* Share
+* Resource upload
 
 PS： Api is based on beego frame for a quick start.
 
@@ -42,7 +42,8 @@ Weixin provide interface to get user info.
 ```
 
 
-## Add new bad habbit what you what break;
+## Add habbit 
+Add new bad habbit what you what break;
 
 URL：https://hostname:port/api/v1/habbit
 Request methold： POST
@@ -65,7 +66,8 @@ Result：
 }
 ```
 
-## Link a friend to be coach
+## Coach link
+Link a friend to be coach
 Weixin maybe provide interface.
 
 URL：https://hostname:port/api/v1/coach/link
@@ -89,8 +91,9 @@ Result：
 
 
 
-## Coach report interface
-URL：https://hostname:port/api/v1/report
+## Coach report
+Coach report interface
+URL：https://hostname:port/api/v1/coach/report
 Request methold： POST
 
 Request parameter： 
@@ -118,12 +121,16 @@ Result：
 ## Top-up margin
 Weixin maybe provide interface.
 
+URL：https://hostname:port/api/v1/margin/recharge
 
-## Application for refund
+## Margin refund
 Weixin maybe provide interface.
+
+URL：https://hostname:port/api/v1/margin/refund
 
 ## History list
 URL：https://hostname:port/api/v1/history/list
+
 Request methold： GET
 
 Request parameter： 
@@ -156,6 +163,7 @@ Result：
 
 ## History item
 URL：https://hostname:port/api/v1/history/list
+
 Request methold： GET
 
 Request parameter： 
@@ -184,8 +192,9 @@ habbit_id | string | N | max 64 char length
 }
 ```
 
-## Cheer for yourself
-URL：https://hostname:port/api/v1/cheer
+## Cheer
+URL：https://hostname:port/api/v1/usr/cheer
+
 Request methold： POST
 
 Request parameter： 
@@ -210,7 +219,11 @@ Result：
 
 ## Share
 Weixin maybe provide interface.
+URL:https://hostname:port/api/v1/usr/share
 
-## Upload
+## Resource
+
+URL:https://hostname:port/api/v1/resource/img
+
 
 
