@@ -85,6 +85,8 @@ URL：https://hostname:port/api/v1/report
 Request methold： POST
 
 Request parameter： 
+
+
 name | type | default | state
 ---|---|---|---
 date | unsigned int | N | occur time
