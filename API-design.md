@@ -24,7 +24,7 @@ errmsg | string | yes | error message
 data | JSON | no | Related to the specific interface
 
 ### Errno
-state | code
+code | state
 ---|---
 10000|	ERR_NOERROR
 10001|	ERR_INTERNAL
