@@ -1,7 +1,10 @@
 
 # API list
 * Log in
-* Add habit
+* habit add
+* habit remove
+* habit keep
+* habit review
 * Coach link
 * Coach report
 * Top-up margin
@@ -74,7 +77,7 @@ Request parameter：
 
 name | type | default | state
 ---|---|---|---
-name | string | N | habit name
+name | string | N | habit name in 64 char
 type | int | N | default habit select 
 
 Result：
