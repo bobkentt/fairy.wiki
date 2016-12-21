@@ -1,26 +1,25 @@
 
 # API list
-1.Log in;
+* Log in
 
-2.Add new bad habbit what you what break;
+* Add new bad habbit what you what break
 
-3.Link a friend to be coach;
+* Link a friend to be coach
 
-4.Coach report interface;
+* Coach report interface
 
-5.Top-up margin;
+* Top-up margin
 
-6.Application for refund;
+* Application for refund
 
-7.History list;
+* History list
 
-8.History item;
+* History item
 
-9.Cheer for yourself;
+* Cheer for yourself
 
-10.share;
-
-11.upload
+* share
+* upload
 
 Ps： Api is based on beego frame for quick start.
 
