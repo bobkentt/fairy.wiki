@@ -12,7 +12,7 @@
 * share
 * upload
 
-PS： Api is based on beego frame for quick start.
+PS： Api is based on beego frame for a quick start.
 
 ## Status code
 
