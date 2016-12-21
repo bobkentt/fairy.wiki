@@ -20,6 +20,8 @@
 
 10.share;
 
+Ps： Api is based on beego frame for quick start.
+
 # API detail
 ## 1.Log in
 
