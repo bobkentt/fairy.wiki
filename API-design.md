@@ -1,10 +1,10 @@
 
 # API list
 * Log in
-* habit add
-* habit remove
-* habit keep
-* habit review
+* Habit add
+* Habit remove
+* Habit keep
+* Habit review
 * Coach link
 * Coach report
 * Top-up margin
