@@ -24,10 +24,22 @@ errmsg | string | yes | error message
 data | JSON | no | Related to the specific interface
 
 ### Errno
-code | state
+state | code
 ---|---
-10000 | success
-10001 | parameter error
+10000|	ERR_NOERROR
+10001|	ERR_INTERNAL
+10002|	ERR_BAD_REQUEST
+10003|	ERR_INVALID_PARAMS
+10004|	ERR_AUTHENTICATE
+10005|	ERR_AUTHORIZE
+10006|	ERR_SIGN
+10007|	ERR_INVALID_TOKEN
+10008|	ERR_EXIST
+10009|	ERR_NOT_EXIST
+10010|	ERR_QUOTA_EXCEEDED
+20000|	ERR_TIMEOUT
+20040|	ERR_OTHER
+
 
 
 # API detail
