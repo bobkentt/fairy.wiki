@@ -41,6 +41,16 @@ code | state
 20040|	ERR_OTHER
 
 
+### Habit default type
+type | state
+---|---
+0|  TYPE_USR_DEFINED
+1|	TYPE_SMOKE
+2|	TYPE_MASTURBATION
+3|	TYPE_SLEEP_DELAY
+4|	TYPE_TALK_DIRTY
+
+
 
 # API detail
 ## Log in
@@ -64,8 +74,8 @@ Request parameter：
 
 name | type | default | state
 ---|---|---|---
-habit_name | string | N | habit name
-habit_type | int | N | default habit select 
+name | string | N | habit name
+type | int | N | default habit select 
 
 Result：
 
@@ -149,7 +159,7 @@ Request parameter：
 
 name | type | default | state
 ---|---|---|---
-habit_name | string | N | max 64 char length
+name | string | N | max 64 char length
 offset | int | 0 | for multipage
 limit | int | 20 | for multipage
 
@@ -181,7 +191,7 @@ Request methold： GET
 Request parameter： 
 name | type | default | state
 ---|---|---|---
-habit_id | string | N | max 64 char length
+hid | string | N | max 64 char length
 ```
 {
     "errno":10000,
