@@ -1,27 +1,18 @@
 
 # API list
 * Log in
-
 * Add new bad habbit what you what break
-
 * Link a friend to be coach
-
 * Coach report interface
-
 * Top-up margin
-
 * Application for refund
-
 * History list
-
 * History item
-
 * Cheer for yourself
-
 * share
 * upload
 
-Ps： Api is based on beego frame for quick start.
+PS： Api is based on beego frame for quick start.
 
 ## Status code
 
