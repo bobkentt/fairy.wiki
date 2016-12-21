@@ -198,9 +198,9 @@ Result：
 ```
 
 
-## share
+## Share
 Weixin maybe provide interface.
 
-## upload
+## Upload
 
 
